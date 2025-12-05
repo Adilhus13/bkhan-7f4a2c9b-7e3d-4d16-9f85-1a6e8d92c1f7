@@ -1,0 +1,1 @@
+{"ast":null,"code":"export const initialAuthState = {\n  user: null,\n  token: null,\n  loading: false,\n  error: null,\n  isLoggedIn: false\n};","map":null,"metadata":{},"sourceType":"module","externalDependencies":[]}
